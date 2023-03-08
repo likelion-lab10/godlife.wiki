@@ -9,9 +9,7 @@ LAB10의 React Project의 오신것을 환영합니다!😎
 ## 👫 DevLab1 프로젝트의 구성원
 |이로운 [<br>(rowooncoding)](https://github.com/rowooncoding)|현지수 [<br>(hyunzsu)](https://github.com/guahyoung)| 전하준 [<br>(hajunJeon)](https://github.com/bomi5375)|심유선 [<br>(simYuseon)](https://github.com/rowooncoding)|윤성민[<br>(sm022)](https://github.com/bsw98)
 |---|---|---|---|---|
-|
-![이로운](https://avatars.githubusercontent.com/u/114975279?s=400&u=136607651ecac4392d4e07df83ed7dccaff12012&v=4)|![현지수](https://avatars.githubusercontent.com/u/108773199?v=4)|![전하준](https://avatars.githubusercontent.com/u/83108580?v=4)|![심유선](https://avatars.githubusercontent.com/u/111304551?v=4)|![윤성민](https://avatars.githubusercontent.com/u/77651050?v=4)
-|
+|![이로운](https://avatars.githubusercontent.com/u/114975279?s=400&u=136607651ecac4392d4e07df83ed7dccaff12012&v=4)|![현지수](https://avatars.githubusercontent.com/u/108773199?v=4)|![전하준](https://avatars.githubusercontent.com/u/83108580?v=4)|![심유선](https://avatars.githubusercontent.com/u/111304551?v=4)|![윤성민](https://avatars.githubusercontent.com/u/77651050?v=4)|
 ### 데일리 스크럼
 
 #### 프로젝트 1주차 (1월 27일~2월 5일)
