@@ -7,7 +7,7 @@ LAB10의 React Project의 오신것을 환영합니다!😎
 팀 그라운드 룰, 데일리 스크럼 및 스프린트 회고의 과정들의 기록들을 남기는 공간입니다🗓️
 
 ## 👫 DevLab1 프로젝트의 구성원
-|이로운 [<br>(rowooncoding)](https://github.com/rowooncoding)|현지수 [<br>(hyunzsu)](https://github.com/guahyoung)| 전하준 [<br>(hajunJeon)](https://github.com/bomi5375)|심유선 [<br>(simYuseon)](https://github.com/rowooncoding)|윤성민[<br>(sm022)](https://github.com/sm022)
+|이로운 [<br>(rowooncoding)](https://github.com/rowooncoding)|현지수 [<br>(hyunzsu)](https://github.com/hyunzsu)| 전하준 [<br>(hajunJeon)](https://github.com/Majesty-jun)|심유선 [<br>(simYuseon)](https://github.com/SimYuseon)|윤성민[<br>(sm022)](https://github.com/sm022)
 |---|---|---|---|---|
 |![이로운](https://avatars.githubusercontent.com/u/114975279?s=400&u=136607651ecac4392d4e07df83ed7dccaff12012&v=4)|![현지수](https://avatars.githubusercontent.com/u/108773199?v=4)|![전하준](https://avatars.githubusercontent.com/u/83108580?v=4)|![심유선](https://avatars.githubusercontent.com/u/111304551?v=4)|![윤성민](https://user-images.githubusercontent.com/102462534/217584045-4b0d6322-583e-4aab-a508-10750023e088.png)|
 ### 📆 데일리 스크럼
