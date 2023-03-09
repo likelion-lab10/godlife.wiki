@@ -5,7 +5,7 @@
     💬 데일리 스크럼
   </summary>
   <ul>
-   <li><a href="#">2023년 03월 3일</a></li>
+   <li><a href="https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-03%EC%9D%BC">2023년 03월 3일</a></li>
    <li><a href="#">2023년 03월 4일</a></li>
    <li><a href="#">2023년 03월 6일</a></li>
   </ul>
