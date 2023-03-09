@@ -1,0 +1,42 @@
+<h1><a href="#">HOME</a></h1>
+<h1> 📝 Agile Pocess</h1>
+ <details>
+  <summary>
+    💬 데일리 스크럼
+  </summary>
+  <ul>
+   <li><a href="#">2023년 03월 3일</a></li>
+   <li><a href="#">2023년 03월 4일</a></li>
+   <li><a href="#">2023년 03월 6일</a></li>
+  </ul>
+ </details>
+
+ <details>
+  <summary>
+    🥸 주간 스프린트 회의
+  </summary>
+  <ul>
+   <li><a href="#">Week 1</a></li>
+   <li><a href="#">Week 2</a></li>
+   <li><a href="#">Week 3</a></li>
+  </ul>
+ </details>
+
+ <details>
+  <summary>
+    🫠 주간 스프린트 회고
+  </summary>
+  <ul>
+   <li><a href="#">Week 1</a></li>
+   <li><a href="#">Week 2</a></li>
+   <li><a href="#">Week 3</a></li>
+  </ul>
+ </details>
+
+
+<h1> 📚 Ground Rule</h1>
+<ul>
+ <li><a href="#">커밋 컨벤션</a></li>
+ <li><a href="#">코딩 컨벤션</a></li>
+ <li><a href="#">브랜치 컨벤션</a></li>
+</ul>
