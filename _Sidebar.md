@@ -8,7 +8,7 @@
    <li><a href="https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-03%EC%9D%BC">2023년 03월 3일</a></li>
    <li><a href="https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-04%EC%9D%BC">2023년 03월 4일</a></li>
    <li><a href="https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-06%EC%9D%BC">2023년 03월 6일</a></li>
-   <li><a href="">2023년 03월 10일</a><li>
+   <li><a href="https://github.com/likelion-lab10/godlife/wiki/23.03.10-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023년 03월 10일</a><li>
  </ul>
  </details>
 
