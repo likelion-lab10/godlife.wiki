@@ -25,7 +25,7 @@
   <ul>
    <li><a href="https://github.com/likelion-lab10/godlife/wiki/23.03.06-~-23.03.10-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">Week 1</a></li>
    <li><a href="https://github.com/likelion-lab10/godlife/wiki/23.03.13-~-23.03.17-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">Week 2</a></li>
-   <li><a href="#">Week 3</a></li>
+   <li><a href="">Week 3</a></li>
   </ul>
  </details>
 
